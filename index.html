@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>An Educational Platform For Developing Advanced Teaching Skills</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts للخطوط العربية -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    
+    <script src="https://unpkg.com/scrollreveal"></script>
+    
+<body>
+
+    <header>
+        <div class="container">
+            <nav class="navbar">
+
+                <a href="#home" class="logo" >An Educational Platform For Developing Advanced Teaching Skills</a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#contact">Contact Us </a></li>
+                    <li><a href="login.html"> login</a></li>
+
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </ul>
+                
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>
+                    <span class="typed-text" id="typed"></span>
+                </h1>
+                <p id="hero-subtitle">منهج عملي، أدوات قابلة للتنفيذ، ودورات مرتبة خطوة بخطوة</p>
+                <a href="#courses" class="btn">ابدأ الآن</a>
+            </div>
+        </div>
+        
+        <div class="scroll-hint">
+            <i class="fas fa-chevron-down fa-2x"></i>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title">عن منصتنا</h2>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>منصة تعليمية لتطوير مهارات التدريس المتقدمه</h3>
+                    <p>نحن منصة عربية متخصصة في تطوير مهارات التدريس للمعلمين والمشرفين التربويين ومدربي التدريب. نهدف إلى تقديم محتوى تعليمي عالي الجودة يساعد في تحسين الممارسات التعليمية وتطوير الأساليب التدريسية.</p>
+                    <p>تقدم منصتنا مجموعة متنوعة من الدورات التدريبية التي تغطي مختلف جوانب العملية التعليمية، من التخطيط للدروس إلى تقييم الطلاب، باستخدام أحدث الأساليب التربوية والتقنيات التعليمية.</p>
+                    <a href="#courses" class="btn btn-outline">استكشف الكورسات</a>
+                </div>
+                
+                <div class="about-image">
+                    <img src="https://picsum.photos/600/400" alt="عن منصتنا" loading="lazy">
+                </div>
+            </div>
+            
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h4>منهج عملي</h4>
+                    <p>دورات مصممة بتطبيقات عملية قابلة للتنفيذ في الفصل الدراسي</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h4>متدرج في المستويات</h4>
+                    <p>مسار تعليمي متدرج من المبتدئ إلى المحترف في التدريس</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h4>شهادات معتمدة</h4>
+                    <p>شهادات إتمام معتمدة من جهات تعليمية مرموقة</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h4>مجتمع تفاعلي</h4>
+                    <p>انضم إلى مجتمع من المعلمين لتبادل الخبرات والأفكار</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="courses">
+        <div class="container">
+            <h2 class="section-title">الكورسات المتاحة</h2>
+            
+            <div class="courses-grid" id="coursesContainer">
+
+            </div>
+        </div>
+    </section>
+
+    <div class="modal" id="courseModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalCourseTitle">عنوان الكورس</h3>
+                <button class="modal-close" id="modalClose">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="modules-sidebar" id="modulesSidebar">
+
+                </div>
+                <div class="video-content" id="videoContent">
+                    <div class="video-player">
+                        <iframe id="videoFrame" width="100%" height="100%" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <h4 class="video-title" id="videoTitle">عنوان الفيديو</h4>
+                    <p class="video-desc" id="videoDesc">وصف الفيديو</p>
+                    <button class="btn complete-btn" id="completeBtn">تم المشاهدة</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo"></div>
+                    <p>منصة عربية متكاملة لتطوير مهارات التدريس المتقدمة للمعلمين والمشرفين التربويين ومدربي التدريب.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#courses">الكورسات</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                
+                
+            </div>
+            
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة ©منصة تعليمية لتطوير مهارات التدريس المتقدمه  - 2023</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
